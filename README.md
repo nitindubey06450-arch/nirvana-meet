@@ -5,7 +5,7 @@
   <p>Built with <strong>MERN Stack (MongoDB, Express, React 18, Node.js)</strong>, <strong>WebRTC P2P Mesh</strong>, and <strong>Socket.io</strong></p>
 
   <p>
-    <strong>Developed with ❤️ by <a href="#">Nitin Dubey</a> (Full Stack Developer)</strong>
+    <strong>Developed with ❤️ by <a href="https://github.com/nitindubey06450-arch">Nitin Dubey</a> (Full Stack Developer)</strong>
   </p>
 
   <p>
@@ -196,8 +196,9 @@ Peer A (Initiator)            Socket.io Signaling Server           Peer B (Recei
 
 ## 👤 Author & Credits
 
-**Developed by Nitin Dubey**  
+**Developed by [Nitin Dubey](https://github.com/nitindubey06450-arch)**  
 *Full Stack Developer*  
+- 🐙 GitHub: [@nitindubey06450-arch](https://github.com/nitindubey06450-arch)
 - 💼 Web & Real-Time Communications Specialist  
 - 🚀 Passionate about clean code, WebRTC, and scalable MERN applications.
 
